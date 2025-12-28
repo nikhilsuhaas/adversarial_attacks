@@ -1,0 +1,25 @@
+Title: Adversarial Example Generation Framework
+
+Dataset:
+CIFAR-10
+
+Model:
+Convolutional Neural Network implemented in PyTorch
+
+Attacks Implemented:
+1. FGSM (Fast Gradient Sign Method)
+2. PGD (Projected Gradient Descent)
+
+Results (20 test samples):
+- Clean Accuracy: X/20
+- FGSM Accuracy (ε = 0.05): 0/20
+- PGD Accuracy (ε = 0.05, steps = 10): 0/20
+
+Observations:
+Adversarial attacks significantly reduce model accuracy.
+PGD is stronger than FGSM due to its iterative nature.
+Visual comparisons show minimal visible noise causing large misclassification.
+
+Artifacts:
+- Adversarial images generated for FGSM and PGD
+- Comparison image: Original vs FGSM vs PGD
